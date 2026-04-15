@@ -1,0 +1,75 @@
+/* Quick Links Block */
+.quick-links {
+  --ql-accent: #ffcd11;
+  --ql-link-color: #0067b8;
+  --ql-heading-size: 26px;
+  --ql-link-size: 14px;
+  --ql-gap: 30px;
+
+  padding: 40px 0 10px;
+}
+
+.quick-links > div {
+  margin-bottom: var(--ql-gap);
+}
+
+.quick-links h2 {
+  font-size: var(--ql-heading-size);
+  font-weight: 700;
+  font-family: var(--heading-font-family, sans-serif);
+  text-transform: capitalize;
+  margin: 0 0 4px;
+  line-height: 1.2;
+}
+
+.quick-links h2::after {
+  content: '';
+  display: block;
+  width: 40px;
+  height: 5px;
+  background: var(--ql-accent);
+  margin-top: 6px;
+}
+
+.quick-links ul {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 0;
+}
+
+.quick-links ul li {
+  margin: 0;
+  padding: 0;
+}
+
+.quick-links ul li a {
+  display: inline-block;
+  color: var(--ql-link-color);
+  font-size: var(--ql-link-size);
+  font-weight: 700;
+  font-family: var(--heading-font-family, sans-serif);
+  text-decoration: none;
+  line-height: 1.2;
+  padding: 4px 0;
+}
+
+.quick-links ul li a::after {
+  content: ' \203A';
+  margin-left: 2px;
+}
+
+.quick-links ul li a:hover {
+  text-decoration: underline;
+}
+
+@media (width >= 900px) {
+  .quick-links {
+    display: flex;
+    gap: var(--ql-gap);
+  }
+
+  .quick-links > div {
+    flex: 1;
+    margin-bottom: 0;
+  }
+}

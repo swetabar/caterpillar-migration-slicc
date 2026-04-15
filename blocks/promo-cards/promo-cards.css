@@ -1,0 +1,112 @@
+.promo-cards {
+  --promo-bg: #ffffff;
+  --promo-text: #000000;
+  --promo-accent: #ffcd11;
+  --promo-accent-border: #b18d00;
+  --promo-padding: 60px;
+  --promo-gap: 0px;
+}
+
+/* row = flex container for text + image */
+.promo-cards > div {
+  display: flex;
+  flex-direction: column;
+  gap: var(--promo-gap);
+}
+
+/* text cell */
+.promo-cards > div > div:first-child {
+  background: var(--promo-bg);
+  color: var(--promo-text);
+  padding: 40px var(--promo-padding) var(--promo-padding);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.promo-cards h2 {
+  font-size: 26px;
+  font-weight: 700;
+  margin-top: 0;
+  margin-bottom: 16px;
+  text-transform: capitalize;
+  line-height: 1.25;
+}
+
+/* accent bar before description */
+.promo-cards > div > div:first-child p:first-of-type::before {
+  content: '';
+  display: block;
+  width: 40px;
+  height: 5px;
+  background: var(--promo-accent);
+  margin-bottom: 16px;
+}
+
+.promo-cards p {
+  font-size: 14px;
+  line-height: 1.2;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+/* CTA button styling - override global reset */
+main .promo-cards .button-wrapper {
+  display: block;
+  margin-top: 10px;
+}
+
+main .promo-cards a.button:any-link {
+  display: inline-flex;
+  align-items: center;
+  background: var(--promo-accent);
+  color: var(--promo-text);
+  border: 1px solid var(--promo-accent-border);
+  border-radius: 0;
+  padding: 6px 15px;
+  font-size: 14px;
+  font-weight: 400;
+  text-decoration: none;
+  text-transform: capitalize;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+main .promo-cards a.button:any-link:hover {
+  background: #e6b800;
+}
+
+/* image cell */
+.promo-cards > div > div:last-child {
+  overflow: hidden;
+  line-height: 0;
+}
+
+.promo-cards > div > div:last-child picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.promo-cards > div > div:last-child img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (width >= 900px) {
+  .promo-cards > div {
+    flex-direction: row;
+  }
+
+  .promo-cards > div > div:first-child {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+
+  .promo-cards > div > div:last-child {
+    flex: 0 0 50%;
+    max-width: 50%;
+    min-height: 310px;
+  }
+}

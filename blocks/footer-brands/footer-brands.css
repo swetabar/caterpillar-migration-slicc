@@ -1,0 +1,71 @@
+/* Footer Brands Block */
+.footer-brands {
+  --footer-brands-bg: #f2f2f2;
+  --footer-brands-text: #000;
+  --footer-brands-font-size: 14px;
+
+  background: var(--footer-brands-bg);
+  color: var(--footer-brands-text);
+  font-size: var(--footer-brands-font-size);
+  padding: 24px 0 16px;
+}
+
+.footer-brands-wrapper {
+  max-width: 100% !important;
+  padding: 0 !important;
+}
+
+.footer-brands h2 {
+  font-size: var(--footer-brands-font-size);
+  font-weight: 700;
+  margin: 0 0 12px;
+  line-height: 1.4;
+}
+
+.footer-brands > div {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.footer-brands > div > div {
+  margin-bottom: 8px;
+}
+
+.footer-brands ul {
+  list-style: none;
+  margin: 0 0 8px;
+  padding: 0;
+}
+
+.footer-brands ul li {
+  margin: 0 0 2px;
+  line-height: 1.5;
+}
+
+.footer-brands a {
+  color: var(--footer-brands-text);
+  text-decoration: none;
+  font-size: var(--footer-brands-font-size);
+}
+
+.footer-brands a:hover {
+  text-decoration: underline;
+}
+
+@media (width >= 900px) {
+  .footer-brands > div {
+    padding: 0 32px;
+  }
+
+  /* Second row: brand columns in a flex row */
+  .footer-brands > div:nth-child(2) {
+    display: flex;
+    gap: 24px;
+  }
+
+  .footer-brands > div:nth-child(2) > div {
+    flex: 1;
+    min-width: 0;
+  }
+}

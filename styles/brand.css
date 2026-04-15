@@ -1,0 +1,13 @@
+:root {
+  --heading-font-family: "Roboto Condensed", sans-serif;
+  --body-font-family: "Roboto Condensed", sans-serif;
+  --background-color: rgb(255, 255, 255);
+  --text-color: rgb(0, 0, 0);
+  --link-color: rgb(63, 63, 63);
+  --link-hover-color: rgb(0, 86, 179);
+  --section-padding: 0px;
+  --nav-height: 36px;
+  --content-max-width: 1140px;
+}
+
+html, body { overflow: auto !important; }
