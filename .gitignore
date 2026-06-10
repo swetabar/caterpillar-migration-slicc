@@ -4,6 +4,7 @@ logs/*
 node_modules/*
 
 helix-importer-ui
+tools/importer/*
 .DS_Store
 *.bak
 .idea
