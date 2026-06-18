@@ -1,0 +1,37 @@
+{
+  "variantName": "hero-fullbleed",
+  "baseBlock": "hero",
+  "version": "1.0.0",
+  "created": "2026-06-18T00:00:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.gct.com/",
+    "originPage": "GCT homepage",
+    "blockPosition": "top"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "accent",
+    "density": "spacious",
+    "purpose": "hero",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "full-bleed background image + optional overlay heading + optional CTA",
+    "buttonCount": 0,
+    "imageCount": 1
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "top-of-page full-width promotional banners",
+      "edge-to-edge hero imagery with optional overlay text"
+    ],
+    "notSuitableFor": [
+      "rounded/contained promo banners",
+      "text-only intros"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/index"],
+    "reuseCount": 1,
+    "lastUsed": "2026-06-18T00:00:00.000Z"
+  }
+}
