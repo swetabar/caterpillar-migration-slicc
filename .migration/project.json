@@ -5,7 +5,10 @@
   "contentHostUrl": "https://content.da.live/swetabar/caterpillar-migration-slicc/",
   "sites": {
     "caterpillar-migration-slicc": {
-      "libraryUrl": "https://main--sta-boilerplate--aemdemos.aem.page/tools/sidekick/library.json"
+      "libraryUrl": "https://main--sta-boilerplate--aemdemos.aem.page/tools/sidekick/library.json",
+      "type": "da",
+      "previewOrg": "swetabar",
+      "previewSite": "caterpillar-migration-slicc"
     }
   }
 }
