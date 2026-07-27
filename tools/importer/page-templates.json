@@ -1,0 +1,159 @@
+{
+  "metadata": {
+    "projectType": "da"
+  },
+  "templates": [
+    {
+      "name": "homepage",
+      "urls": [
+        "https://www.allianz.com/en.html"
+      ],
+      "representativeUrl": "https://www.allianz.com/en.html",
+      "coverageGaps": [],
+      "description": "Allianz corporate homepage with hero stage, three-column news carousel, highlight/columns panels, feature-teaser cards, stat tiles, careers media block, social feed and closing contact CTA",
+      "blocks": [
+        {
+          "name": "hero-overlay",
+          "instances": [
+            "#onemarketing-main-wrapper div.stage.container div.c-stage",
+            ".stage.container .c-stage"
+          ]
+        },
+        {
+          "name": "carousel-news",
+          "instances": [
+            "#onemarketing-main-wrapper div.carousel.container",
+            "div.carousel.container"
+          ]
+        },
+        {
+          "name": "columns-panels",
+          "instances": [
+            "#onemarketing-main-wrapper > div.parsys > div.wrapper.container:nth-of-type(2)"
+          ]
+        },
+        {
+          "name": "cards-feature",
+          "instances": [
+            "#onemarketing-main-wrapper > div.parsys > div.wrapper.container:nth-of-type(3)"
+          ]
+        },
+        {
+          "name": "cards-stats",
+          "instances": [
+            "#onemarketing-main-wrapper > div.parsys > div.wrapper.container:nth-of-type(4)"
+          ]
+        },
+        {
+          "name": "columns-media",
+          "instances": [
+            "#onemarketing-main-wrapper > div.parsys > div.wrapper.container:nth-of-type(5)"
+          ]
+        },
+        {
+          "name": "embed-social",
+          "instances": [
+            "#onemarketing-main-wrapper div.flockler-integration",
+            "#onemarketing-main-wrapper > div.parsys > div.wrapper.container:nth-of-type(6)"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "A",
+          "name": "Hero (stage)",
+          "selector": [
+            "#onemarketing-main-wrapper div.stage.container div.c-stage",
+            ".stage.container .c-stage"
+          ],
+          "style": null,
+          "blocks": ["hero-overlay"],
+          "defaultContent": []
+        },
+        {
+          "id": "B",
+          "name": "News carousel",
+          "selector": [
+            "#onemarketing-main-wrapper div.carousel.container",
+            "div.carousel.container"
+          ],
+          "style": null,
+          "blocks": ["carousel-news"],
+          "defaultContent": []
+        },
+        {
+          "id": "2a",
+          "name": "Highlight panels + topic buttons",
+          "selector": [
+            "#onemarketing-main-wrapper > div.parsys > div.wrapper.container:nth-of-type(2)"
+          ],
+          "style": null,
+          "blocks": ["columns-panels"],
+          "defaultContent": [
+            "#onemarketing-main-wrapper > div.parsys > div.wrapper.container:nth-of-type(2) .button.parbase"
+          ]
+        },
+        {
+          "id": "2b",
+          "name": "Insights & Specials",
+          "selector": [
+            "#onemarketing-main-wrapper > div.parsys > div.wrapper.container:nth-of-type(3)"
+          ],
+          "style": "highlight",
+          "blocks": ["cards-feature"],
+          "defaultContent": [
+            "#onemarketing-main-wrapper > div.parsys > div.wrapper.container:nth-of-type(3) .headline"
+          ]
+        },
+        {
+          "id": "2c",
+          "name": "Allianz at a glance (stats)",
+          "selector": [
+            "#onemarketing-main-wrapper > div.parsys > div.wrapper.container:nth-of-type(4)"
+          ],
+          "style": null,
+          "blocks": ["cards-stats"],
+          "defaultContent": [
+            "#onemarketing-main-wrapper > div.parsys > div.wrapper.container:nth-of-type(4) .headline"
+          ]
+        },
+        {
+          "id": "2d",
+          "name": "Careers at Allianz Group",
+          "selector": [
+            "#onemarketing-main-wrapper > div.parsys > div.wrapper.container:nth-of-type(5)"
+          ],
+          "style": "highlight",
+          "blocks": ["columns-media"],
+          "defaultContent": [
+            "#onemarketing-main-wrapper > div.parsys > div.wrapper.container:nth-of-type(5) .headline"
+          ]
+        },
+        {
+          "id": "2e",
+          "name": "Stay up to date (social feed)",
+          "selector": [
+            "#onemarketing-main-wrapper > div.parsys > div.wrapper.container:nth-of-type(6)"
+          ],
+          "style": null,
+          "blocks": ["embed-social"],
+          "defaultContent": [
+            "#onemarketing-main-wrapper > div.parsys > div.wrapper.container:nth-of-type(6) .headline"
+          ]
+        },
+        {
+          "id": "2f",
+          "name": "Find us in your market (contact CTA)",
+          "selector": [
+            "#onemarketing-main-wrapper > div.parsys > div.wrapper.container:nth-of-type(7)"
+          ],
+          "style": "dark",
+          "blocks": [],
+          "defaultContent": [
+            "#onemarketing-main-wrapper > div.parsys > div.wrapper.container:nth-of-type(7) .c-wrapper.centeraligned"
+          ]
+        }
+      ]
+    }
+  ]
+}

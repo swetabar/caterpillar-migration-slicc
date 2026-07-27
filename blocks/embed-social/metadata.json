@@ -1,0 +1,38 @@
+{
+  "variantName": "embed-social",
+  "baseBlock": "embed",
+  "version": "1.0.0",
+  "created": "2026-07-27T00:00:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.allianz.com/en.html",
+    "originPage": "Allianz corporate homepage",
+    "blockPosition": "bottom"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "spacious",
+    "purpose": "social-feed",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "single external URL to a social feed / post embed",
+    "buttonCount": 0,
+    "imageCount": 0
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "'stay up to date' social media feeds (Instagram / LinkedIn / Flockler)",
+      "embedding a third-party social post or aggregation widget",
+      "external social content sections"
+    ],
+    "notSuitableFor": [
+      "self-hosted video (use a video block)",
+      "static image galleries authored inline"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/en"],
+    "reuseCount": 1,
+    "lastUsed": "2026-07-27T00:00:00.000Z"
+  }
+}

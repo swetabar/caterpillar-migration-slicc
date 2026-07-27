@@ -1,0 +1,38 @@
+{
+  "variantName": "columns-panels",
+  "baseBlock": "columns",
+  "version": "1.0.0",
+  "created": "2026-07-27T00:00:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.allianz.com/en.html",
+    "originPage": "Allianz corporate homepage",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "compact",
+    "purpose": "feature",
+    "imagePattern": "noimg"
+  },
+  "contentPattern": {
+    "structure": "3 side-by-side panels (text panel + inverted panel + embedded chart)",
+    "buttonCount": 3,
+    "imageCount": 0
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "side-by-side highlight panels with mixed content (text + embeds)",
+      "layouts combining light and inverted/dark panels",
+      "informational panel rows with links or buttons"
+    ],
+    "notSuitableFor": [
+      "uniform repeatable cards (use a cards variant)",
+      "large image + text media rows (use columns-media)"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/en"],
+    "reuseCount": 1,
+    "lastUsed": "2026-07-27T00:00:00.000Z"
+  }
+}

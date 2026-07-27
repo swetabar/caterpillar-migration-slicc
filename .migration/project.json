@@ -8,7 +8,8 @@
       "libraryUrl": "https://main--sta-boilerplate--aemdemos.aem.page/tools/sidekick/library.json",
       "type": "da",
       "previewOrg": "swetabar",
-      "previewSite": "caterpillar-migration-slicc"
+      "previewSite": "caterpillar-migration-slicc",
+      "botProtected": true
     }
   }
 }

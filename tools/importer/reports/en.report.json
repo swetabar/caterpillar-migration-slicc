@@ -1,0 +1,17 @@
+{
+  "status": "success",
+  "url": "https://www.allianz.com/en.html",
+  "path": "en",
+  "timestamp": "2026-07-27T19:00:24.849Z",
+  "title": "Insurance and Asset Management worldwide | Allianz",
+  "template": "homepage",
+  "blocks": [
+    "hero-overlay",
+    "carousel-news",
+    "columns-panels",
+    "cards-feature",
+    "cards-stats",
+    "columns-media",
+    "embed-social"
+  ]
+}
